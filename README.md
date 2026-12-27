@@ -85,7 +85,7 @@ Shop_Easy, an online retail business, reports falling customers engagement and c
 
    The presence of mixed positive and mixed negative suggests that there are opportunity to convert these mixed experiences into more clearly positive ones, potentially boosting overall ratings. Addressing the specific concerns in mixed reviews could elevate customer satisfaction. 
 
-### Recommendations:
+## Recommendations:
   
 **1. Increase Conversion Rates**
 
