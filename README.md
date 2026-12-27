@@ -92,7 +92,7 @@ Shop_Easy, an online retail business, reports falling customers engagement and c
 **Baseline:** 9.6% overall
   - **Prioritise high-converting products:** focus campaigns on Hockey-sticks(15.5%), Ski-Boots(14.6%) and Baseball Gloves(13.7%).
   - **Build on peak months:** run seasonal and personalized promotions in January(17.3%) and September(12.2%).
-  - **reduce funnel drop:** review product pages, pricing display and checkout to turn more clicks into purchase.
+  - **Reduce funnel-drop:** review product pages, pricing display and checkout to turn more clicks into purchase.
     
 **2. Enhance Customer Engagement:**
     
